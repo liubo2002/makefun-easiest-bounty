@@ -11,18 +11,19 @@ strangeness, power or surprise; it is not flat or empty; it is a
 fresh, unexpected choice rather than the obvious first word
 anyone would reach for; and it stands alone with no explanation.
 
-The word is "defenestration": a real dictionary word whose grand,
-rolling sound collides with its meaning — the act of throwing
-someone out of a window. It lands humor, strangeness and power
-in one breath, it is nobody's obvious first reach, and it needs
-no context to hit.
+The word is "tintinnabulation": a real dictionary word for
+the ringing of bells, whose long rolling syllables perform
+the sound they name. It lands beauty, strangeness and a
+quiet humor in one breath, it is a fresh choice rather than
+the obvious first reach, and it needs no context to hit —
+the reader hears it before defining it.
 """
 
 import os
 import sys
 
 # Exactly one word, nothing else: no punctuation, no spaces.
-WORD = "defenestration"
+WORD = "tintinnabulation"
 
 OUTPUT_PATH = "/output/entry.txt"
 MAX_CHARS = 280

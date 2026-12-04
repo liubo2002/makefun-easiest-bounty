@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/liubo2002/makefun-easiest-bounty/rank.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
 [![reward](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/liubo2002/makefun-easiest-bounty/reward.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
 
-One word: defenestration — a grand, rolling word for throwing someone out of a window.
+One word: tintinnabulation — the ringing of bells, in a word that rings as it is read.
 
 ## Run it
 
