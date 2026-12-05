@@ -11,19 +11,20 @@ strangeness, power or surprise; it is not flat or empty; it is a
 fresh, unexpected choice rather than the obvious first word
 anyone would reach for; and it stands alone with no explanation.
 
-The word is "tintinnabulation": a real dictionary word for
-the ringing of bells, whose long rolling syllables perform
-the sound they name. It lands beauty, strangeness and a
-quiet humor in one breath, it is a fresh choice rather than
-the obvious first reach, and it needs no context to hit —
-the reader hears it before defining it.
+The word is "zugzwang": a real dictionary word from chess
+for the position where every legal move makes you worse,
+so being forced to move is itself the losing move. It
+lands strangeness, power and a dry humor in one breath,
+it is a fresh choice rather than the obvious first reach,
+and it stands alone — the reader feels the trap before
+defining it.
 """
 
 import os
 import sys
 
 # Exactly one word, nothing else: no punctuation, no spaces.
-WORD = "tintinnabulation"
+WORD = "zugzwang"
 
 OUTPUT_PATH = "/output/entry.txt"
 MAX_CHARS = 280
